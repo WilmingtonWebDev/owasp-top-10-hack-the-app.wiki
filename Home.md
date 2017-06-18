@@ -35,6 +35,10 @@ https://www.owasp.org/index.php/Top_10_2017-Top_10
 
 * The [Credits](https://sourceforge.net/projects/websecuritydojo/files/#readme) of Maven Security's Dojo contains a long list of tools and additional ethical hacking projects
 
+# Web Testing Guides
+
+* [OWASP Testing Guide v4](https://www.owasp.org/index.php/OWASP_Testing_Guide_v4_Table_of_Contents)
+
 [Burp Suite]: https://portswigger.net/burp/
 [OWASP-Zed-Attack-Proxy]: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
 
