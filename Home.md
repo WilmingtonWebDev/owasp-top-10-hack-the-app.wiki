@@ -19,12 +19,18 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 * [Burp Suite][Burp Suite]
 * [OWASP Zed Attack Proxy][OWASP-Zed-Attack-Proxy]
 
+## SQL Injection
+
+- [SQL-Map][SQL-Map] (Which was demonstrated at the OWASP Top 10 talk)
+
 # More tool lists
 
 * The [Credits](https://sourceforge.net/projects/websecuritydojo/files/#readme) of Maven Security's Dojo contains a long list of tools and additional ethical hacking projects
 
 [Burp Suite]: https://portswigger.net/burp/
 [OWASP-Zed-Attack-Proxy]: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
+
+[SQL-Map]: http://sqlmap.org/
 
 [Deploying-locally-with-Docker]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-locally-with-Docker
 [Deploying-to-AWS-with-Ansible]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-to-AWS-with-Ansible
