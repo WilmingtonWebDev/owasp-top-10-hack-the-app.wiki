@@ -10,6 +10,7 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 
 * [Deploying-locally-with-Docker][Deploying-locally-with-Docker]
 * [Deploying to AWS with Ansible][Deploying-to-AWS-with-Ansible]
+* [Deploy a VirtualBox Dojo][Deploy-a-Dojo]
 
 # Tools to help you exploit the Juice Shop
 
@@ -20,3 +21,4 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 [Burp Suite]: https://portswigger.net/burp/
 [Deploying-locally-with-Docker]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-locally-with-Docker
 [Deploying-to-AWS-with-Ansible]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-to-AWS-with-Ansible
+[Deploy-a-Dojo]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Self-contained-Dojo-from-Maven-Security
