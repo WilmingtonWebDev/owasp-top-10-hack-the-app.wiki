@@ -1,0 +1,19 @@
+Install Ansible & other dependencies
+
+```
+# Activate vituralenv (always a good idea)
+# then run
+pip install -r requirements.txt
+```
+
+Run deployment playbook:
+
+```
+# export AWS credentials
+# then run
+ansible-playbook \
+    -e 'deploy_key_name={{ name of deploy key }}'
+    owasp-top-10-hack-the-web.yml
+```
+
+IMPORTANT: Be sure that your AWS credentials are available in your environment to ensure that the playbook can deploy to AWS.
