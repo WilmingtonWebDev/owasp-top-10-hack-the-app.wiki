@@ -12,6 +12,10 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 * [Deploying to AWS with Ansible][Deploying-to-AWS-with-Ansible]
 * [Deploy a Maven Security VirtualBox Dojo][Deploy-a-Dojo]
 
+## Reminder of the OWASP Top 10 (2017)
+
+https://www.owasp.org/index.php/Top_10_2017-Top_10
+
 # Tools to help you exploit the Juice Shop
 
 ## Man-in-the-Middle-Proxies
