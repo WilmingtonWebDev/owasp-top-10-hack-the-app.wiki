@@ -1,3 +1,11 @@
+# Intro
+
+This page is part of Wilmington Web Devs OWASP Top 10 Talks.
+
+Hack-the-App is a 2 hour workshop where we aim to try and apply some of the techniques we learned at the previous _OWASP Top 10_ talk.
+
+For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us that the OWASP Top 10 are present and ready to be exploited.
+
 # Deploying the OWASP Juice Shop App
 
 * [Deploying-locally-with-Docker][Deploying-locally-with-Docker]
