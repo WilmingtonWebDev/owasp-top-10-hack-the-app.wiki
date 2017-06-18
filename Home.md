@@ -7,8 +7,6 @@
 
 * [Burp Suite][Burp Suite]
 
-[Deploying-locally-with-Docker][Deploying-locally-with-Docker]
-
 # Tools
 
 [Burp Suite]: https://portswigger.net/burp/
