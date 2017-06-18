@@ -19,8 +19,6 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 * [Burp Suite][Burp Suite]
 * [OWASP Zed Attack Proxy][OWASP-Zed-Attack-Proxy]
 
-# Tools
-
 [Burp Suite]: https://portswigger.net/burp/
 [OWASP-Zed-Attack-Proxy]: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
 
