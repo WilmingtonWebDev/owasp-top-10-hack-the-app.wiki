@@ -10,7 +10,7 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 
 * [Deploying-locally-with-Docker][Deploying-locally-with-Docker]
 * [Deploying to AWS with Ansible][Deploying-to-AWS-with-Ansible]
-* [Deploy a VirtualBox Dojo][Deploy-a-Dojo]
+* [Deploy a Maven Security VirtualBox Dojo][Deploy-a-Dojo]
 
 # Tools to help you exploit the Juice Shop
 
@@ -18,6 +18,10 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 
 * [Burp Suite][Burp Suite]
 * [OWASP Zed Attack Proxy][OWASP-Zed-Attack-Proxy]
+
+# More tool lists
+
+* The [Credits](https://sourceforge.net/projects/websecuritydojo/files/#readme) of Maven Security's Dojo contains a long list of tools and additional ethical hacking projects
 
 [Burp Suite]: https://portswigger.net/burp/
 [OWASP-Zed-Attack-Proxy]: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
