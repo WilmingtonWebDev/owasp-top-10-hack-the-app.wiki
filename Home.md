@@ -8,7 +8,7 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 
 # Deploying the OWASP Juice Shop App
 
-* [Deploying-locally-with-Docker][Deploying-locally-with-Docker]
+* [Deploying locally with Docker][Deploying-locally-with-Docker]
 * [Deploying to AWS with Ansible][Deploying-to-AWS-with-Ansible]
 * [Deploy a Maven Security VirtualBox Dojo][Deploy-a-Dojo]
 
