@@ -23,6 +23,10 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 
 - [SQL-Map][SQL-Map] (Which was demonstrated at the OWASP Top 10 talk)
 
+## Other
+
+- [The Browser Exploitation Framework (BeEF)][BeEF]
+
 # More tool lists
 
 * The [Credits](https://sourceforge.net/projects/websecuritydojo/files/#readme) of Maven Security's Dojo contains a long list of tools and additional ethical hacking projects
@@ -31,6 +35,8 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 [OWASP-Zed-Attack-Proxy]: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
 
 [SQL-Map]: http://sqlmap.org/
+
+[BeEF]: http://beefproject.com/
 
 [Deploying-locally-with-Docker]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-locally-with-Docker
 [Deploying-to-AWS-with-Ansible]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-to-AWS-with-Ansible
