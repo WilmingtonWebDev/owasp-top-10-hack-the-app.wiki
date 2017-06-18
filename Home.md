@@ -1,1 +1,8 @@
-Welcome to the owasp-top-10-hack-the-app wiki!
+# Deploying the OWASP Juice Shop App
+
+* Local Deployment
+* Deployment to AWS
+
+# Tools to help you exploit the Juice Shop
+
+* [Burp Suite](https://portswigger.net/burp/)
