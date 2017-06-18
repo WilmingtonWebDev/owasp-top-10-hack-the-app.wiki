@@ -14,11 +14,16 @@ For the workshop we'll be deploying the OWASP Juice Shop App with guarantees us 
 
 # Tools to help you exploit the Juice Shop
 
+## Man-in-the-Middle-Proxies
+
 * [Burp Suite][Burp Suite]
+* [OWASP Zed Attack Proxy][OWASP-Zed-Attack-Proxy]
 
 # Tools
 
 [Burp Suite]: https://portswigger.net/burp/
+[OWASP-Zed-Attack-Proxy]: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
+
 [Deploying-locally-with-Docker]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-locally-with-Docker
 [Deploying-to-AWS-with-Ansible]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Deploying-to-AWS-with-Ansible
 [Deploy-a-Dojo]: /WilmingtonWebDev/owasp-top-10-hack-the-app/wiki/Self-contained-Dojo-from-Maven-Security
